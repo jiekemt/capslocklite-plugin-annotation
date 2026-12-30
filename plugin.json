@@ -2,11 +2,100 @@
   "schema_version": 1,
   "id": "com.capslocklite.annotation",
   "name": "全局批注",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "author": "CapsLock Lite 社区",
   "description": "冻结屏幕并在上面批注：画笔、橡皮擦、矩形、椭圆、箭头、马赛克，可复制到剪贴板或导出 PNG。",
   "license": "MIT",
   "min_host_version": "1.32.1",
-  "source_sha256": "b48c03885c48818bbcedfeb466ce722cc929934790c8a52d5bebf51d61f1491b",
+  "source_sha256": "91a86a0e9bab0d39b445dd6ff53c4c2c38c8bcf6881eac861ea2513df7cba5c4",
+  "icon": {
+    "viewBox": 64,
+    "stroke": 4.2,
+    "shapes": [
+      {
+        "type": "line",
+        "points": [
+          [
+            10,
+            58
+          ],
+          [
+            18,
+            60
+          ],
+          [
+            26,
+            57
+          ],
+          [
+            34,
+            60
+          ],
+          [
+            42,
+            57
+          ],
+          [
+            50,
+            60
+          ]
+        ],
+        "paint": "stroke",
+        "width": 3.2
+      },
+      {
+        "type": "polygon",
+        "points": [
+          [
+            24,
+            32
+          ],
+          [
+            36,
+            44
+          ],
+          [
+            13,
+            54
+          ]
+        ],
+        "paint": "tint"
+      },
+      {
+        "type": "line",
+        "points": [
+          [
+            30,
+            38
+          ],
+          [
+            48,
+            20
+          ]
+        ],
+        "paint": "stroke",
+        "width": 8.5
+      },
+      {
+        "type": "polygon",
+        "points": [
+          [
+            24,
+            32
+          ],
+          [
+            36,
+            44
+          ],
+          [
+            13,
+            54
+          ]
+        ],
+        "paint": "stroke",
+        "width": 3.8
+      }
+    ]
+  },
   "icon_sha256": "e86ef0d78bba040c8796042ed719a0b5cfc44120ac1c2bf73e524f0fca078fbc"
 }
