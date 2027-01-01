@@ -1,5 +1,5 @@
 ﻿// CapsLock Lite 全局批注插件
-// 版本：1.0.1
+// 版本：1.0.3
 // 适用：CapsLock Lite 1.3.0（插件契约 1）
 // 许可：MIT（见分发包内 LICENSE）
 //
@@ -50,9 +50,9 @@ namespace CapsLockLite.Plugins.Annotation
 
         public string Id { get { return "com.capslocklite.annotation"; } }
         public string Name { get { return "全局批注"; } }
-        public string Version { get { return "1.0.2"; } }
+        public string Version { get { return "1.0.3"; } }
         public string Author { get { return "CapsLock Lite 社区"; } }
-        public string Description { get { return "冻结屏幕并在上面批注：画笔、橡皮擦、矩形、椭圆、箭头、马赛克，可导出图片。"; } }
+        public string Description { get { return "冻结屏幕并在上面批注：提供画笔、橡皮擦、矩形、椭圆、箭头、马赛克等工具，可复制到剪贴板或导出 PNG。"; } }
 
         public IPluginAction[] CreateActions()
         {
